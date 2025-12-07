@@ -1,0 +1,83 @@
+.weather-card {
+  border-radius: 15px;
+  padding: 20px;
+  margin-top: 20px;
+  transition: background 0.5s ease;
+  color: #fff;
+  text-align: center;
+}
+
+.weather-card img {
+  width: 100px;
+  height: 100px;
+}
+
+.weather-card h2 {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+}
+
+.weather-card h3 {
+  font-size: 2rem;
+}
+
+.desc {
+  text-transform: capitalize;
+  font-weight: 500;
+}
+
+.details {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 10px;
+  font-size: 0.9rem;
+}
+
+/* Backgrounds for weather types */
+.clear-day {
+  background: linear-gradient(135deg, #67f0a4, #63b3ed);
+}
+
+.clear-night {
+  background: linear-gradient(135deg, #2c3e50, #4ca1af);
+}
+
+.clouds-day {
+  background: linear-gradient(135deg, #d7dde8, #a1c4fd);
+}
+
+.clouds-night {
+  background: linear-gradient(135deg, #232526, #414345);
+}
+
+.rain-day {
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+}
+
+.rain-night {
+  background: linear-gradient(135deg, #373b44, #4286f4);
+}
+
+.thunderstorm-day {
+  background: linear-gradient(135deg, #bdc3c7, #2c3e50);
+}
+
+.thunderstorm-night {
+  background: linear-gradient(135deg, #000000, #434343);
+}
+
+.snow-day {
+  background: linear-gradient(135deg, #e0eafc, #cfdef3);
+}
+
+.snow-night {
+  background: linear-gradient(135deg, #1c1c1c, #555555);
+}
+
+.mist-day {
+  background: linear-gradient(135deg, #d3cce3, #e9e4f0);
+}
+
+.mist-night {
+  background: linear-gradient(135deg, #2c3e50, #4ca1af);
+}

@@ -1,0 +1,40 @@
+.forecast-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 15px;
+  padding: 10px 15px;
+  margin: 5px;
+  width: 100px;
+  color: #fff;
+  text-align: center;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.forecast-card:hover {
+  transform: scale(1.05);
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.forecast-card img {
+  width: 50px;
+  height: 50px;
+  margin: 5px 0;
+}
+
+.day {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.temp {
+  margin: 2px 0;
+  font-size: 0.9rem;
+}
+
+.desc {
+  font-size: 0.8rem;
+  text-transform: capitalize;
+}
